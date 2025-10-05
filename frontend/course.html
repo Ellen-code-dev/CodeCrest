@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Details | CodeCrest</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="course.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar">
+    <div class="logo" onclick="goHome()" style="cursor:pointer;">💻 CodeCrest</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">About</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <!-- Course Details -->
+  <main class="course-details">
+    <h2 id="courseTitle"></h2>
+    <p id="courseDescription"></p>
+
+    <div class="lessons">
+      <h3>Lessons</h3>
+      <ul id="lessonList"></ul>
+    </div>
+
+    <div class="progress-section">
+      <p>Progress:</p>
+      <div class="progress-bar">
+        <div id="progressFill"></div>
+      </div>
+      <button id="completeBtn">Mark Course as Completed</button>
+    </div>
+
+    <p id="completionMessage" class="hidden">🎉 Congratulations! You’ve completed this course.</p>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Co
